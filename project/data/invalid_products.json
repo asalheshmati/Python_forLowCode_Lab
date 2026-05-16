@@ -1,0 +1,17 @@
+{
+  "products": [
+    {
+      "id": "BAD001",
+      "name": "",
+      "category": "Electronics",
+      "price": -10.00,
+      "features": []
+    },
+    {
+      "id": "BAD002",
+      "category": "Wearables",
+      "price": 0,
+      "features": ["GPS"]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+2026-05-16 12:53:28,858 - product_generator_refactored - INFO - Loading JSON from: /Users/asalheshmati/Desktop/LAB/W4/D3/project/data/invalid_products.json
+2026-05-16 12:53:28,859 - product_generator_refactored - INFO - Found 2 raw products in file
+2026-05-16 12:53:28,859 - product_generator_refactored - ERROR - ERROR in validate_product_data(): ValidationError
+  Product ID: BAD001
+  Invalid fields:
+    - ('name',): Name must not be empty
+    - ('price',): ensure this value is greater than 0
+  Suggestion: Fix the invalid fields listed above
+2026-05-16 12:53:28,859 - product_generator_refactored - WARNING - Skipping invalid product: BAD001
+2026-05-16 12:53:28,859 - product_generator_refactored - ERROR - ERROR in validate_product_data(): ValidationError
+  Product ID: BAD002
+  Invalid fields:
+    - ('name',): field required
+    - ('price',): ensure this value is greater than 0
+  Suggestion: Fix the invalid fields listed above
+2026-05-16 12:53:28,859 - product_generator_refactored - WARNING - Skipping invalid product: BAD002
+2026-05-16 12:53:28,859 - product_generator_refactored - INFO - Validated 0 of 2 products
+2026-05-16 12:53:28,860 - product_generator_refactored - INFO - Loading JSON from: /Users/asalheshmati/Desktop/LAB/W4/D3/project/data/malformed.json
+2026-05-16 12:53:28,860 - product_generator_refactored - ERROR - ERROR in load_json_file(): JSONDecodeError
+  Location: File '/Users/asalheshmati/Desktop/LAB/W4/D3/project/data/malformed.json', line 5, column 7
+  Message: Expecting ',' delimiter
+  Suggestion: Check JSON syntax at line 5

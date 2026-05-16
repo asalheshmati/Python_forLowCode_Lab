@@ -1,0 +1,18 @@
+2026-05-16 12:40:36,448 - __main__ - INFO - Generating description for: Wireless Bluetooth Headphones (ID: P001)
+2026-05-16 12:40:36,448 - __main__ - INFO - API call attempt 1 of 3
+2026-05-16 12:40:38,220 - __main__ - WARNING - ERROR in OpenAIWrapper.generate_description(): APIError
+  Attempt: 1 of 3
+  Error type: APIConnectionError
+  Status code: N/A
+  Message: Connection error.
+  Retrying in 1 seconds...
+2026-05-16 12:40:43,962 - __main__ - ERROR - ERROR in OpenAIWrapper.generate_description(): APIError
+  Attempt: 3 of 3
+  Error type: APIConnectionError
+  Status code: N/A
+  Message: Connection error.
+  Suggestion: Check API key, rate limits, or try again later
+2026-05-16 12:40:43,963 - __main__ - ERROR - ERROR in generate_description(): APIError
+  Product: Wireless Bluetooth Headphones (ID: P001)
+  Message: Connection error.
+  Suggestion: Check API key and rate limits

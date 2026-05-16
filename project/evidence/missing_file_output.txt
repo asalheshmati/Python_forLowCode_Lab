@@ -1,0 +1,5 @@
+2026-05-16 12:56:23,450 - product_generator_refactored - INFO - Loading JSON from: /Users/asalheshmati/Desktop/LAB/W4/D3/project/data/does_not_exist.json
+2026-05-16 12:56:23,450 - product_generator_refactored - ERROR - ERROR in load_json_file(): FileNotFoundError
+  Location: File '/Users/asalheshmati/Desktop/LAB/W4/D3/project/data/does_not_exist.json' not found
+  Current directory: /Users/asalheshmati/Desktop/LAB/W4/D3
+  Suggestion: Check that the file path is correct and the file exists

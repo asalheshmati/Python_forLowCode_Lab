@@ -1,0 +1,9 @@
+results.json
+product_generator_*.log
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+outputs/*
+!outputs/.gitkeep
